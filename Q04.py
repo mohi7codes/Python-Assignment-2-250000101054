@@ -1,0 +1,15 @@
+a = 10
+a += 5
+print("Addition =", a)
+a -= 2
+print("Subtraction =", a)
+a *= 2
+print("Multiplication =", a)
+a /= 2
+print("Division =", a)
+a //= 2
+print("Floor Division =", a)
+a %= 3
+print("Modulus =", a)
+a **= 2
+print("Power =", a)
